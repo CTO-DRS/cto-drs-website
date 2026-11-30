@@ -1,51 +1,26 @@
-/* CTO-DRS Service Worker — network-first + offline fallback
-   يضمن دائماً أحدث محتوى عند توفر الشبكة، ويجعل الموقع
-   يعمل من النسخة المخزنة أثناء انقطاع الاتصال. */
-const CACHE = "cto-drs-v1";
-const OFFLINE_URL = "/index.html";
-
-self.addEventListener("install", (event) => {
-  event.waitUntil(
-    caches.open(CACHE).then((cache) => cache.addAll([OFFLINE_URL, "/manifest.webmanifest"])).then(() => self.skipWaiting())
-  );
+const V="ctodrs-v4";
+const SHELL=["/","/icon-192.png"];
+self.addEventListener("install",e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()));});
+self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()));});
+self.addEventListener("fetch",e=>{
+ const r=e.request,u=new URL(r.url);
+ if(r.method!=="GET"||u.origin!==location.origin)return;
+ if(u.pathname.startsWith("/videos/"))return; // never cached or precached: the browser streams from the network
+ if(u.pathname.startsWith("/api")||u.pathname.startsWith("/admin")||u.pathname.startsWith("/orbit")||u.pathname.startsWith("/app/"))return;
+ if(r.mode==="navigate"){
+  e.respondWith(fetch(r).then(x=>{const cp=x.clone();if(x.ok)caches.open(V).then(c=>c.put("/",cp));return x;}).catch(()=>caches.match("/")));return;
+ }
+ e.respondWith(caches.match(r).then(hit=>{
+  const net=fetch(r).then(x=>{if(x.ok){const cp=x.clone();caches.open(V).then(c=>c.put(r,cp));}return x;}).catch(()=>hit);
+  return hit||net;
+ }));
 });
 
-self.addEventListener("activate", (event) => {
-  event.waitUntil(
-    caches
-      .keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim())
-  );
-});
-
-self.addEventListener("fetch", (event) => {
-  const req = event.request;
-  if (req.method !== "GET") return;
-
-  const url = new URL(req.url);
-  // نفس الأصل فقط (GitHub Pages) — لا نتدخل في طلبات الجهات الخارجية
-  if (url.origin !== self.location.origin) return;
-
-  event.respondWith(
-    fetch(req)
-      .then((res) => {
-        // تخزين النسخة الناجحة للرجوع إليها دون اتصال
-        if (res && res.ok) {
-          const copy = res.clone();
-          caches.open(CACHE).then((cache) => cache.put(req, copy)).catch(() => {});
-        }
-        return res;
-      })
-      .catch(() =>
-        caches.match(req).then((cached) => {
-          if (cached) return cached;
-          // طلب تنقل (صفحة) دون اتصال → الصفحة الرئيسية المخزنة
-          if (req.mode === "navigate") {
-            return caches.match(OFFLINE_URL).then((fallback) => fallback || Response.error());
-          }
-          return Response.error();
-        })
-      )
-  );
-});
+self.addEventListener("push",e=>{e.waitUntil((async()=>{
+ let d={};try{d=await (await fetch("/api/latest-update",{cache:"no-store"})).json();}catch(x){}
+ if(!d||!d.tag)return; // nothing real to announce: show nothing
+ const ar=(self.registration.scope,true);
+ await self.registration.showNotification("تحديث جديد: "+d.ar+" "+d.tag,{body:"New update: "+d.en+" "+d.tag,icon:"/icon-192.png",badge:"/icon-192.png",tag:"upd-"+d.id,data:{id:d.id}});
+})());});
+self.addEventListener("notificationclick",e=>{e.notification.close();const id=e.notification.data&&e.notification.data.id;
+ e.waitUntil(self.clients.matchAll({type:"window"}).then(cs=>{const u="/"+(id?"#app="+id:"");for(const c of cs){if("focus"in c){c.navigate(u).catch(()=>{});return c.focus();}}return self.clients.openWindow(u);}));});
