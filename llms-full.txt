@@ -1,90 +1,278 @@
-# CTO-DRS — النص الكامل للموقع | Full Site Text
+# CTO.DRS: full app details
 
-> CTO-DRS مطوّر تقني وجهة تطوير مفتوحة المصدر — هندسة البرمجيات، الأمن السيبراني، وتطوير تطبيقات أندرويد الأصلية والابتكار. الفلسفة: تقنية مفيدة وآمنة وقابلة للصيانة ومتاحة للجميع.
-> CTO-DRS is a full-stack developer and open-source publisher working across software engineering, cybersecurity, native Android development, and open innovation. Philosophy: useful, secure, maintainable technology for everyone.
+Site: https://cto-drs.com/ . Developer: https://cto-drs.com/about/en/ . All downloads come from GitHub Releases.
 
-- الموقع | Website: https://cto-drs.com
-- GitHub: https://github.com/CTO-DRS
-- البريد العام | General: info@cto-drs.com · الدعم الفني | Support: support@cto-drs.com · المشاريع | Projects: contact@cto-drs.com · الأكاديمية | Academy: academy@cto-drs.com
-- تيليجرام | Telegram: https://t.me/ctodrs
-- إكس / تويتر | X: https://x.com/cto_drs
-- إنستغرام | Instagram: https://www.instagram.com/cto.drs
-- تيك توك | TikTok: https://www.tiktok.com/@cto.drs
-- يوتيوب | YouTube: https://youtube.com/@cto-drs
-- واتساب أعمال | WhatsApp Business: https://wa.me/message/MVTVWPOPFOVFF1
-- لينك تري | Linktree (كل الروابط | all links): https://linktr.ee/cto.drs
-- أكاديمية الرشيد | Al-Rasheed Academy (LMS — مسارات في الأمن السيبراني والبرمجة والاختراق الأخلاقي، 8 مسارات و41 دورة و82 تحدياً | cybersecurity & programming paths, 8 tracks, 41 courses, 82 challenges): https://academy.cto-drs.com
+## Saqr Code / صقر كود
 
-## نبذة | About
+- Page (en): https://cto-drs.com/saqr/en/
+- Page (ar): https://cto-drs.com/saqr/
+- Platform: Android
+- Status: available
+- Repository: https://github.com/CTO-DRS/saqr-code-public
 
-CTO-DRS وجهة تقنية متخصصة في بناء برمجيات حقيقية بمعايير إنتاج: تطبيقات أندرويد أصلية بلغة Kotlin مع Jetpack Compose، مواقع وأنظمة ويب آمنة بـ Next.js و Node.js، تقييم أمني واختبار اختراق أخلاقي بأدوات احترافية مثل Burp Suite و Metasploit، أدوات وأتمتة بلغة Python، وهندسة خصوصية بأنظمة offline-first التي تعمل دون اتصال وتحترم بيانات المستخدم. كل المشاريع مفتوحة المصدر وقابلة للتدقيق على GitHub.
+An Arabic-first AI coding agent for Android: describe what you want in Arabic, and it reads your project, edits files and runs commands.
+وكيل البرمجة العربي على أندرويد: اكتب طلبك بالعربية، والصقر يقرأ مشروعك ويعدّل ملفاته وينفّذ الأوامر.
 
-Timeline: 2024 أساسيات هندسة الويب (PHP, JavaScript, SQL, Python). 2025 التحول لتطوير أندرويد الأصلي (Kotlin, Jetpack Compose, offline-first). 2026 دمج الأمن الدفاعي وهندسة الخصوصية في كل مشروع.
+Features:
+- Arabic-first agent
+- Bring your own key (BYOK)
+- Plan approval and diff preview
+- File tree and code editor
+- Linux terminal without root (proot + Alpine, SHA-256 verified)
 
-## الخدمات | Services
+How to use:
+1. Download the APK and install it (allow installs from this source once).
+2. Add an API key from your provider (Anthropic, OpenAI, Gemini, OpenRouter, DeepSeek or custom). Keys are stored encrypted on your device.
+3. Create a project from a template (HTML/CSS/JS, Python or Node).
+4. Write your request in Arabic. Review the plan and the diff preview, then approve.
 
-1. تطوير تطبيقات أندرويد أصلية — Kotlin و Jetpack Compose، أداء أصلي، بنية نظيفة MVVM.
-2. تطوير مواقع وتطبيقات ويب آمنة — Next.js و React للواجهات و Node.js للخلفية مع ترميز آمن.
-3. تقييم أمني واختبار اختراق أخلاقي — فحص ثغرات، تقارير تفصيلية، إصلاح وتدقيق متابِع.
-4. أدوات وأتمتة بـ Python — سكربتات، بوتات، أتمتة مهام ومعالجة بيانات.
-5. مشاريع مفتوحة المصدر — بناء ونشر مكتبات وأدوات للمجتمع التقني.
-6. هندسة الخصوصية وأنظمة offline-first — تطبيقات تعمل دون اتصال وتُقلّل جمع البيانات إلى الصفر.
+## NeoKey / نيو كيورد
 
-منهجية العمل: استشارة مجانية → عرض فني ومالي خلال 48 ساعة → بيئة تجريبية ومتابعة أسبوعية → مراجعة أمنية قبل التسليم → ضمان 30 يوماً. الدفعات: 40% بدء، 30% نسخة أولى، 30% تسليم نهائي. توقيع NDA متاح قبل أي نقاش تفصيلي.
+- Page (en): https://cto-drs.com/neokey/en/
+- Page (ar): https://cto-drs.com/neokey/
+- Platform: Android
+- Status: available
+- Repository: https://github.com/CTO-DRS/neokey-public
 
-## التطبيقات | Open-Source Apps
+A smart Arabic keyboard with prediction that understands hamza and taa marbuta, swipe-on-space language switching, and everything processed on your device.
+لوحة مفاتيح عربية ذكية بتنبؤ يفهم الهمزات والتاء المربوطة، وتبديل بسحبة على المسافة، وكل المعالجة على جهازك.
 
-1. NexusLink (v3.1.0, Android + macOS): مركز أجهزتك المحلي — مرآة الشاشة والتحكم عن بُعد، نقل الملفات، مزامنة الحافظة وبث الوسائط بين الأجهزة على الشبكة المحلية بتشفير تام E2E بلا سحابة ولا حسابات. https://github.com/CTO-DRS/NexusLink
-2. SecureNet VPN (v1.8.23, Android): شبكة افتراضية خاصة ببروتوكول WireGuard مع ماسح أمان للجهاز ومحسّن شبكة — Kotlin + C++ (NDK) + Go بمعمارية MVVM. https://github.com/CTO-DRS/SecureNetVPN
-3. SuperBiz (v3.5.2, Android): نظام إدارة أعمال متكامل يعمل دون اتصال 100% — فواتير ومخزون ونقاط بيع متوافقة مع ZATCA مع أكثر من 1400 اختبار وحدة. https://github.com/CTO-DRS/SuperBiz
-4. DRS Smart Keyboard (v1.4.2, Android): لوحة مفاتيح أندرويد ذكية. https://github.com/CTO-DRS/DRS-Smart-Keyboard
-5. Onyx Keyboard (v1.0.0, Android): لوحة مفاتيح تركز على الخصوصية. https://github.com/CTO-DRS/OnyxKeyboard
-6. NovaFiles (v0.41.0, Android): مدير ملفات سريع. https://github.com/CTO-DRS/NovaFiles
-7. Violet Chat (v0.1.14, Android): تطبيق محادثة. https://github.com/CTO-DRS/VioletChat
-8. Lumina Studio (v1.1.0, Android): استوديو إبداعي. https://github.com/CTO-DRS/Lumina-Studio
-9. لغة عربي / Arabi Lang (v1.37.0): لغة برمجة قوامها العربية مبنية على Python. https://github.com/CTO-DRS/arabi-lang
-10. DRS AI (main, Web): منصة ذكاء اصطناعي ذاتية الاستضافة self-hosted. https://github.com/CTO-DRS/DRS-AI-Web
+Features:
+- Prediction aware of hamza and taa marbuta
+- Switch language by swiping the space bar
+- Clipboard, assistant and text tools
+- Themes, backgrounds and sounds
+- On-device processing
 
-كل التطبيقات مجانية ومفتوحة المصدر، وروابط التنزيل المباشرة من https://cto-drs.com/#/downloads
+How to use:
+1. Install the APK, then enable NeoKey in Android's language and keyboard settings.
+2. Pick a theme and background from the appearance settings.
+3. Use the clipboard, the assistant and the text tools from inside the keyboard.
+4. Set sounds and privacy options to taste.
 
-## الأسئلة الشائعة | FAQ
+## Daftar / دفتر
 
-س: كم تستغرق مدة تنفيذ المشاريع؟
-ج: تعتمد المدة على حجم المشروع وتعقيده؛ الموقع التعريفي يستغرق عادة من 5 إلى 10 أيام عمل، بينما تستغرق الأنظمة المتكاملة والتطبيقات المخصصة من 4 إلى 12 أسبوعاً، مع جدول زمني واضح بمراحل محددة قبل بدء التنفيذ.
+- Page (en): https://cto-drs.com/daftar/en/
+- Page (ar): https://cto-drs.com/daftar/
+- Platform: Android + Desktop
+- Status: available
+- Repository: https://github.com/CTO-DRS/daftar-public
 
-س: كيف أبدأ مشروعاً جديداً؟
-ج: تواصل عبر صفحة التواصل أو احجز استشارة مجانية؛ تُناقش الفكرة وتُحدد المتطلبات، ثم يُرسل عرض فني ومالي مفصل خلال 48 ساعة، ويبدأ العمل فور الموافقة.
+Arabic invoices and inventory with paper-invoice scanning and professional PDF export.
+فواتير وجرد بالعربية مع مسح ضوئي للفواتير الورقية وتصدير PDF احترافي.
 
-س: ما التقنيات المستخدمة؟
-ج: Next.js وReact للواجهات، Node.js مع قواعد بيانات حديثة للخلفية، Kotlin لتطبيقات الأندرويد، وأدوات اختبار اختراق مثل Burp Suite وMetasploit — تُختار الحزمة الأنسب لطبيعة المشروع.
+Features:
+- Flutter, local SQLite, offline
+- Dynamic item table
+- Camera invoice scan with review
+- PDF export with Amiri font
 
-س: كيف تُضمن جودة المشاريع؟
-ج: مراجعات كود أسبوعية، اختبارات آلية ويدوية (Unit & E2E)، مراجعة أمنية شاملة قبل التسليم، وبيئة تجريبية لمتابعة التقدم أولاً بأول.
+How to use:
+1. Install the app. Data stays local in SQLite and works offline.
+2. Add your items in the dynamic item table.
+3. Scan a paper invoice with the camera. Add a Gemini or OpenRouter key in settings, or use the local ML Kit fallback, then check the result on the review screen.
+4. Export a PDF (Amiri font): preview, share on WhatsApp, or save to Download/Daftar.
 
-س: هل توقعون اتفاقيات سرية NDA؟
-ج: نعم، تُوقَّع اتفاقية NDA قبل أي اجتماع تفصيلي، وتُخزن بيانات العميل بسرية عبر قنوات مشفرة دون أي ذكر علني دون إذن خطي.
+## NexusLink / نيكسوس لينك
 
-س: ما الذي يشمله الضمان؟
-ج: إصلاح أي عيوب برمجية مجاناً لمدة 30 يوماً بعد التسليم مع دعم فني عبر البريد والتواصل المباشر.
+- Page (en): https://cto-drs.com/nexuslink/en/
+- Page (ar): https://cto-drs.com/nexuslink/
+- Platform: Windows, macOS, Linux, Android
+- Status: available
+- Repository: https://github.com/CTO-DRS/NexusLink
 
-س: ما طرق الدفع ونظام الدفعات؟
-ج: تحويل بنكي وبوابات دفع إلكتروني؛ دفعات مرنة: 40% بدء، 30% نسخة أولى، 30% تسليم نهائي (المشاريع الصغيرة 50/50).
+Link your devices over the local network: screen mirroring, file transfer and clipboard sync, encrypted and with no cloud.
+اربط أجهزتك على الشبكة المحلية: مرآة شاشة ونقل ملفات ومزامنة حافظة، بتشفير تام وبلا سحابة.
 
-س: هل تصدرون فواتير رسمية؟
-ج: نعم، فاتورة ضريبية رسمية إلكترونية لكل عملية دفع مع مستندات إضافية عند الحاجة.
+Features:
+- Mirroring, file transfer, clipboard sync
+- Local network only, no cloud
+- Pairing token for every device
+- Windows, macOS, Linux and Android
 
-س: ما سياسة الإلغاء والاسترجاع؟
-ج: الإلغاء متاح في أي وقت؛ تُحسب قيمة الأعمال المنجزة ويُسترد الفرق خلال 7 أيام عمل دون رسوم خفية.
+How to use:
+1. On the computer, download the installer from the releases page and install it. The hub runs right after launch with no setup.
+2. On the phone, install the Android APK (allow unknown sources once) and join the same Wi-Fi.
+3. Open the Connect tab and scan the QR shown by the desktop app. The first pairing is by QR.
 
-س: هل يوجد دعم بعد التسليم؟
-ج: دعم فني مجاني 30 يوماً، ثم عقود دعم شهرية مرنة تشمل المراقبة والتحديثات والاستجابة السريعة.
+## SuperBiz / سوبر بيز
 
-س: ماذا يشمل عقد الصيانة الشهرية؟
-ج: نسخ احتياطي دوري تلقائي، تحديث الحزم والثغرات، مراقبة أداء وأمان على مدار الساعة، تقرير شهري مفصل، وساعات تطوير إضافية.
+- Page (en): https://cto-drs.com/superbiz/en/
+- Page (ar): https://cto-drs.com/superbiz/
+- Platform: Android
+- Status: available
+- Repository: https://github.com/CTO-DRS/SuperBiz
 
-س: كيف تتم اجتماعات المتابعة؟
-ج: اجتماع أسبوعي عبر فيديو مع تقرير مكتوب، ومتابعة لحظية للمهام عبر لوحة إدارة المشروع.
+A complete offline business manager: invoices, point of sale, inventory and a business health score.
+نظام إدارة أعمال متكامل يعمل دون اتصال: فواتير ونقاط بيع ومخزون ودرجة صحّة المنشأة.
 
-## ملاحظة للاستشهاد | Citation Note
+Features:
+- Point of sale with smart cart and barcode
+- Invoices, inventory, low-stock alerts
+- Debts, installments and cheques
+- Reports, charts and export
+- Tax QR (ZATCA phase 1) on PDF invoices
+- Full local backup
 
-عند الاستشهاد بمعلومات CTO-DRS أو تطبيقاتها، المصدر الرسمي هو https://cto-drs.com وحساب https://github.com/CTO-DRS — ويُحدَّث محتوى الموقع باستمرار.
+How to use:
+1. Download the signed APK from the releases page.
+2. Allow installs from unknown sources for that file, then install.
+3. Open the app. It works immediately with no sign-up or connection, and all data stays on your device.
+4. Sell from the point of sale, follow debts and installments, then review the reports.
+
+## SecureNet / سيكيور نت
+
+- Page (en): https://cto-drs.com/securenet/en/
+- Page (ar): https://cto-drs.com/securenet/
+- Platform: Android
+- Status: available
+- Repository: https://github.com/CTO-DRS/SecureNetVPN
+
+A private VPN with clear Arabic settings, modern encryption and no logs.
+شبكة افتراضية خاصة بإعدادات عربية واضحة وتشفير حديث، بلا سجلات.
+
+Features:
+- WireGuard (wireguard-go)
+- DNS Shield
+- Smart Network Rules
+- Connection history and quick-connect widget
+- Arabic UI and on-device threat classifier
+
+How to use:
+1. Install the APK and open the app.
+2. Accept the VPN permission Android asks for, then connect with one tap.
+3. Turn on DNS Shield and Smart Network Rules as needed.
+4. Check the connection history and add the quick-connect widget.
+
+## DRS Keyboard / لوحة DRS
+
+- Page (en): https://cto-drs.com/drs-keyboard/en/
+- Page (ar): https://cto-drs.com/drs-keyboard/
+- Platform: Android
+- Status: available
+- Repository: https://github.com/CTO-DRS/DRS-Smart-Keyboard
+
+A DRS-built Android keyboard: Arabic-first, fully private and deeply customizable.
+لوحة مفاتيح أندرويد من تطوير DRS: عربية أولاً وخاصة بالكامل وقابلة للتخصيص بعمق.
+
+Features:
+- Three user modes
+- Theme editor and pack center
+- Smart clipboard and smart typing
+- Live transparency center
+- Backup, restore and self-diagnosis
+
+How to use:
+1. Download the .apk only from the latest release (the .aab is a Google Play bundle and cannot be installed directly).
+2. Enable the keyboard in Android settings and pick a user mode: normal, technical or integrated.
+3. Customize the theme in the theme editor with live preview, and get packs from the pack center.
+4. Update from inside the app through the update center.
+
+## Onyx / أونيكس
+
+- Page (en): https://cto-drs.com/onyx/en/
+- Page (ar): https://cto-drs.com/onyx/
+- Platform: Android
+- Status: available
+- Repository: https://github.com/CTO-DRS/OnyxKeyboard
+
+A real Android keyboard with a futuristic glass-neon design, local intelligence and an encrypted clipboard.
+لوحة مفاتيح أندرويد حقيقية بتصميم زجاجي نيون مستقبلي وذكاء محلي وحافظة مشفّرة.
+
+Features:
+- A real system keyboard (InputMethodService)
+- Arabic and English with instant switching
+- Glass-neon design and 8 themes
+- Local suggestions and correction
+- AES-256/GCM encrypted clipboard
+
+How to use:
+1. Open the app and tap "Activate from system settings".
+2. Turn on the Onyx keyboard switch.
+3. Go back and tap "Choose Onyx now" to make it the default keyboard.
+4. Start typing in any app.
+
+## NovaFiles / نوفا فايلز
+
+- Page (en): https://cto-drs.com/novafiles/en/
+- Page (ar): https://cto-drs.com/novafiles/
+- Platform: Android
+- Status: available
+- Repository: https://github.com/CTO-DRS/NovaFiles
+
+An open-source Android file manager built with Kotlin, Compose and Material 3: encrypted vault, Wi-Fi sharing and network access.
+مدير ملفات أندرويد مفتوح المصدر بـ Kotlin وCompose وMaterial 3: خزنة مشفّرة ومشاركة عبر WiFi ووصول للشبكة.
+
+Features:
+- Material You with native RTL
+- AES-256-GCM encrypted vault
+- FTP, SFTP and SMB client
+- Built-in FTP and WebDAV servers
+- ZIP, 7z, TAR archives
+
+How to use:
+1. Install the APK (Android 8 or newer).
+2. Browse your files and search instantly with type, size and date filters.
+3. Share over Wi-Fi with the built-in FTP or WebDAV server and a QR code.
+4. Keep sensitive files in the vault (AES-256-GCM, fingerprint or PIN).
+
+## arabi-lang / عربي لانج
+
+- Page (en): https://cto-drs.com/arabi-lang/en/
+- Page (ar): https://cto-drs.com/arabi-lang/
+- Platform: Library (Python 3.8+)
+- Status: available
+- Repository: https://github.com/CTO-DRS/arabi-lang
+
+A complete programming language written entirely in Arabic: variables, conditions, loops, functions, classes and more.
+لغة برمجة كاملة بالعربية من أولها لآخرها: متغيرات وشروط وحلقات ودوال وكائنات.
+
+Features:
+- Variables, conditions, loops, functions
+- Classes, interfaces, generators, pattern matching
+- In-language test framework, web server, package manager
+- Standalone executable without Python
+
+How to use:
+1. You only need Python 3.8 or newer. Clone the project.
+2. Run a file with the .عربي extension: python3 arabi.py file.عربي
+3. Or open the interactive interpreter with python3 arabi.py, or run one line with -c.
+
+## Lumina / لومينا
+
+- Page (en): https://cto-drs.com/lumina/en/
+- Page (ar): https://cto-drs.com/lumina/
+- Platform: Android
+- Status: available
+- Repository: https://github.com/CTO-DRS/Lumina-Studio
+
+A cinematic 4K video editor for Android where every pipeline is real: GPU color grading, signal analysis and MP4 export.
+محرر فيديو سينمائي 4K للأندرويد وكل خط معالجة فيه حقيقي: تدريج لوني على GPU وتحليل إشارة وتصدير MP4.
+
+Features:
+- Frame-accurate editing (SMPTE)
+- GPU color grading
+- Real signal analysis: histogram, beat detection
+- Synthesized sound effects
+
+How to use:
+1. Install the APK. The app starts with zero projects and no demo data.
+2. Import your own media and edit with frame-accurate timecode.
+3. Grade color on the GPU. The preview uses the same matrix as the export.
+4. Export an MP4 with the original audio, then share it.
+
+## Wasl / وصل
+
+- Page (en): https://cto-drs.com/wasl/en/
+- Page (ar): https://cto-drs.com/wasl/
+- Platform: Coming soon
+- Status: coming soon
+- Repository: https://github.com/CTO-DRS/wasl-chat-public
+
+A modern Arabic chat app: automatic business replies and a smart summary of what you missed.
+تطبيق محادثة عربي حديث: ردود تلقائية للأعمال وملخص ذكي لما فاتك.
+
+Features:
+- Automatic business replies
+- Smart summary of missed messages
+

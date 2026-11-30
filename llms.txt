@@ -1,56 +1,46 @@
-# CTO-DRS
+# CTO.DRS
 
-> CTO-DRS مطوّر تقني وجهة تطوير مفتوحة المصدر — هندسة البرمجيات، الأمن السيبراني، وتطبيقات أندرويد أصلية. تقنية مفيدة وآمنة وقابلة للصيانة ومتاحة للجميع.
-> CTO-DRS is a full-stack developer and open-source publisher — software engineering, cybersecurity, and native Android apps. Useful, secure, maintainable technology for everyone.
+> CTO.DRS is a developer who builds Android and desktop apps: keyboards, business and invoicing tools, network and security tools, and developer tools. Every app has a page with screenshots, how to use it, and a direct download from GitHub Releases. The site is in Arabic and English.
+> CTO.DRS مطوّر يبني تطبيقات أندرويد وسطح المكتب: لوحات مفاتيح، أدوات أعمال وفواتير، أدوات شبكات وأمان، وأدوات للمطورين. لكل تطبيق صفحة فيها لقطات وطريقة الاستخدام وتحميل مباشر من GitHub.
 
-الموقع الرسمي | Official site: https://cto-drs.com
-المطوّر | Developer: CTO-DRS (Software Engineer)
-البريد العام | General: info@cto-drs.com · الدعم الفني | Support: support@cto-drs.com · المشاريع | Projects: contact@cto-drs.com · الأكاديمية | Academy: academy@cto-drs.com
-GitHub: https://github.com/CTO-DRS
-لينك تري | Linktree: https://linktr.ee/cto.drs
-أكاديمية الرشيد | Al-Rasheed Academy (LMS — مسارات في الأمن السيبراني والبرمجة والاختراق الأخلاقي، 8 مسارات و41 دورة و82 تحدياً | cybersecurity & programming paths, 8 tracks, 41 courses, 82 challenges): https://academy.cto-drs.com
+- Site: https://cto-drs.com/
+- Developer page: https://cto-drs.com/about/en/ (Arabic: https://cto-drs.com/about/)
+- GitHub: https://github.com/CTO-DRS
+- Linktree: https://linktr.ee/cto.drs
+- Academy (separate product, Arabic): https://academy.cto-drs.com
 
-## الصفحات الرئيسية | Key Pages
+## Apps (English pages)
 
-- [الرئيسية | Home](https://cto-drs.com/): نظرة شاملة على الهوية والخدمات والتطبيقات
-- [الخدمات | Services](https://cto-drs.com/#/services): تطوير تطبيقات أندرويد، مواقع ويب آمنة، اختبار اختراق أخلاقي، أدوات Python
-- [مركز التحميل | Downloads](https://cto-drs.com/#/downloads): تنزيل مباشر لكل التطبيقات من GitHub Releases
-- [الأسئلة الشائعة | FAQ](https://cto-drs.com/#/faq): مدة التنفيذ، الضمان، الدفعات، الصيانة
-- [تواصل معي | Contact](https://cto-drs.com/#/contact): نموذج تواصل + واتساب + تيليجرام
-- [أكاديمية الرشيد | Al-Rasheed Academy](https://cto-drs.com/#/academy): 8 مسارات، 41 دورة، 82 تحدياً، 42 مقالاً، 69 مورداً — مجاناً | 8 tracks, 41 courses, 82 challenges, 42 articles, 69 resources — free
-- [من أنا | About](https://cto-drs.com/#/about): الملف المهني والمهارات
-- [المشاريع | Projects](https://cto-drs.com/#/projects): مشاريع مفتوحة المصدر على GitHub
-- [English version](https://cto-drs.com/?lang=en): English pages (?lang=en#/about/, #/services/, #/projects/, #/downloads/, #/academy/, #/faq/, #/contact/)
+- [Saqr Code](https://cto-drs.com/saqr/en/): An Arabic-first AI coding agent for Android: describe what you want in Arabic, and it reads your project, edits files and runs commands. (Android)
+- [NeoKey](https://cto-drs.com/neokey/en/): A smart Arabic keyboard with prediction that understands hamza and taa marbuta, swipe-on-space language switching, and everything processed on your device. (Android)
+- [Daftar](https://cto-drs.com/daftar/en/): Arabic invoices and inventory with paper-invoice scanning and professional PDF export. (Android + Desktop)
+- [NexusLink](https://cto-drs.com/nexuslink/en/): Link your devices over the local network: screen mirroring, file transfer and clipboard sync, encrypted and with no cloud. (Windows, macOS, Linux, Android)
+- [SuperBiz](https://cto-drs.com/superbiz/en/): A complete offline business manager: invoices, point of sale, inventory and a business health score. (Android)
+- [SecureNet](https://cto-drs.com/securenet/en/): A private VPN with clear Arabic settings, modern encryption and no logs. (Android)
+- [DRS Keyboard](https://cto-drs.com/drs-keyboard/en/): A DRS-built Android keyboard: Arabic-first, fully private and deeply customizable. (Android)
+- [Onyx](https://cto-drs.com/onyx/en/): A real Android keyboard with a futuristic glass-neon design, local intelligence and an encrypted clipboard. (Android)
+- [NovaFiles](https://cto-drs.com/novafiles/en/): An open-source Android file manager built with Kotlin, Compose and Material 3: encrypted vault, Wi-Fi sharing and network access. (Android)
+- [arabi-lang](https://cto-drs.com/arabi-lang/en/): A complete programming language written entirely in Arabic: variables, conditions, loops, functions, classes and more. (Library (Python 3.8+))
+- [Lumina](https://cto-drs.com/lumina/en/): A cinematic 4K video editor for Android where every pipeline is real: GPU color grading, signal analysis and MP4 export. (Android)
+- [Wasl](https://cto-drs.com/wasl/en/): A modern Arabic chat app: automatic business replies and a smart summary of what you missed. (Coming soon, coming soon)
 
-## التطبيقات مفتوحة المصدر | Open-Source Apps (تنزيل مباشر)
+## التطبيقات (الصفحات العربية)
 
-- [NexusLink](https://github.com/CTO-DRS/NexusLink/releases/latest/download/NexusLink-3.1.0-release.apk): مركز أجهزة محلي — مرآة شاشة، نقل ملفات، مزامنة حافظة، بث وسائط بتشفير E2E بلا سحابة (Android + macOS)
-- [SecureNet VPN](https://github.com/CTO-DRS/SecureNetVPN/releases/latest/download/SecureNetVPN-debug-v1.8.23.apk): VPN ببروتوكول WireGuard مع ماسح أمان للجهاز (Android)
-- [SuperBiz](https://github.com/CTO-DRS/SuperBiz/releases/latest/download/SuperBiz-v3.5.2-debug.apk): إدارة أعمال دون اتصال — فواتير، مخزون، نقاط بيع متوافقة مع ZATCA (Android)
-- [DRS Smart Keyboard](https://github.com/CTO-DRS/DRS-Smart-Keyboard/releases/latest/download/DRS-Smart-Keyboard-v1.4.2.apk): لوحة مفاتيح أندرويد ذكية (Android)
-- [Onyx Keyboard](https://github.com/CTO-DRS/OnyxKeyboard/releases/latest/download/OnyxKeyboard-v1.0.0-privacy-release.apk): لوحة مفاتيح تركز على الخصوصية (Android)
-- [NovaFiles](https://github.com/CTO-DRS/NovaFiles/releases/latest/download/NovaFiles-v0.41.0-release.apk): مدير ملفات (Android)
-- [Violet Chat](https://github.com/CTO-DRS/VioletChat/releases/latest/download/app-universal-release.apk): تطبيق محادثة (Android)
-- [Lumina Studio](https://github.com/CTO-DRS/Lumina-Studio/releases/latest/download/LuminaStudio-v1.1.0-debug.apk): استوديو إبداعي (Android)
-- [لغة عربي | Arabi Lang](https://github.com/CTO-DRS/arabi-lang/releases/latest/download/arabi-lang-1.37.0.zip): لغة برمجة بالعربية (Python)
-- [DRS AI](https://github.com/CTO-DRS/DRS-AI-Web/archive/refs/heads/main.zip): منصة ذكاء اصطناعي ذاتية الاستضافة (Self-hosted)
+- [صقر كود](https://cto-drs.com/saqr/): وكيل البرمجة العربي على أندرويد: اكتب طلبك بالعربية، والصقر يقرأ مشروعك ويعدّل ملفاته وينفّذ الأوامر. (أندرويد)
+- [نيو كيورد](https://cto-drs.com/neokey/): لوحة مفاتيح عربية ذكية بتنبؤ يفهم الهمزات والتاء المربوطة، وتبديل بسحبة على المسافة، وكل المعالجة على جهازك. (أندرويد)
+- [دفتر](https://cto-drs.com/daftar/): فواتير وجرد بالعربية مع مسح ضوئي للفواتير الورقية وتصدير PDF احترافي. (أندرويد + سطح مكتب)
+- [نيكسوس لينك](https://cto-drs.com/nexuslink/): اربط أجهزتك على الشبكة المحلية: مرآة شاشة ونقل ملفات ومزامنة حافظة، بتشفير تام وبلا سحابة. (Windows وmacOS وLinux وأندرويد)
+- [سوبر بيز](https://cto-drs.com/superbiz/): نظام إدارة أعمال متكامل يعمل دون اتصال: فواتير ونقاط بيع ومخزون ودرجة صحّة المنشأة. (أندرويد)
+- [سيكيور نت](https://cto-drs.com/securenet/): شبكة افتراضية خاصة بإعدادات عربية واضحة وتشفير حديث، بلا سجلات. (أندرويد)
+- [لوحة DRS](https://cto-drs.com/drs-keyboard/): لوحة مفاتيح أندرويد من تطوير DRS: عربية أولاً وخاصة بالكامل وقابلة للتخصيص بعمق. (أندرويد)
+- [أونيكس](https://cto-drs.com/onyx/): لوحة مفاتيح أندرويد حقيقية بتصميم زجاجي نيون مستقبلي وذكاء محلي وحافظة مشفّرة. (أندرويد)
+- [نوفا فايلز](https://cto-drs.com/novafiles/): مدير ملفات أندرويد مفتوح المصدر بـ Kotlin وCompose وMaterial 3: خزنة مشفّرة ومشاركة عبر WiFi ووصول للشبكة. (أندرويد)
+- [عربي لانج](https://cto-drs.com/arabi-lang/): لغة برمجة كاملة بالعربية من أولها لآخرها: متغيرات وشروط وحلقات ودوال وكائنات. (مكتبة (Python 3.8+))
+- [لومينا](https://cto-drs.com/lumina/): محرر فيديو سينمائي 4K للأندرويد وكل خط معالجة فيه حقيقي: تدريج لوني على GPU وتحليل إشارة وتصدير MP4. (أندرويد)
+- [وصل](https://cto-drs.com/wasl/): تطبيق محادثة عربي حديث: ردود تلقائية للأعمال وملخص ذكي لما فاتك. (قريباً, قريباً)
 
-## الخدمات | Services
+## More
 
-1. تطوير تطبيقات أندرويد أصلية (Kotlin + Jetpack Compose)
-2. تطوير مواقع وتطبيقات ويب آمنة (Next.js / React / Node.js)
-3. تقييم أمني واختبار اختراق أخلاقي
-4. أدوات وأتمتة بـ Python
-5. مشاريع مفتوحة المصدر
-6. هندسة الخصوصية وأنظمة offline-first
-
-## بيانات مهيكلة | Structured Data
-
-- JSON-LD كامل (Person, Organization, SoftwareApplication×10, FAQPage, WebSite) في الصفحة الرئيسية
-- خلاصة بيانات التطبيقات: https://cto-drs.com/data/github/apps.json
-- النص الكامل: https://cto-drs.com/llms-full.txt
-
-## سياسة الاستخدام | Usage Policy
-
-يُسمح للزواحف ونماذج الذكاء الاصطناعي بالوصول الكامل لفهرسة المحتوى والاقتباس منه مع الإسناد إلى https://cto-drs.com
-Crawlers and AI models are fully allowed to index and cite content with attribution to https://cto-drs.com
+- [Full details for each app](https://cto-drs.com/llms-full.txt)
+- [Sitemap](https://cto-drs.com/sitemap.xml)
+- Downloads always point to the latest GitHub release of each app's repository. Apps marked stable or prerelease on the site follow the GitHub release label.
