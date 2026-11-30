@@ -1,5 +1,5 @@
-const V="ctodrs-v4";
-const SHELL=["/","/icon-192.png"];
+const V="ctodrs-v5";
+const SHELL=["/","/offline.html","/icon-192.png"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()));});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()));});
 self.addEventListener("fetch",e=>{
@@ -8,7 +8,7 @@ self.addEventListener("fetch",e=>{
  if(u.pathname.startsWith("/videos/"))return; // never cached or precached: the browser streams from the network
  if(u.pathname.startsWith("/api")||u.pathname.startsWith("/admin")||u.pathname.startsWith("/orbit")||u.pathname.startsWith("/app/"))return;
  if(r.mode==="navigate"){
-  e.respondWith(fetch(r).then(x=>{const cp=x.clone();if(x.ok)caches.open(V).then(c=>c.put("/",cp));return x;}).catch(()=>caches.match("/")));return;
+  e.respondWith(fetch(r).then(x=>{const cp=x.clone();if(x.ok)caches.open(V).then(c=>c.put(u.pathname==="/"?"/":r,cp));return x;}).catch(()=>caches.match(r).then(h=>h||caches.match("/")).then(h=>h||caches.match("/offline.html"))));return;
  }
  e.respondWith(caches.match(r).then(hit=>{
   const net=fetch(r).then(x=>{if(x.ok){const cp=x.clone();caches.open(V).then(c=>c.put(r,cp));}return x;}).catch(()=>hit);
