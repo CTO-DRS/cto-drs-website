@@ -1,4 +1,4 @@
-# CTO.DRS: all search engines and AI crawlers are welcome.
+# CTO-DRS: all search engines and AI crawlers are welcome.
 User-agent: *
 Allow: /
 

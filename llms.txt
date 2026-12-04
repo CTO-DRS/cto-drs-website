@@ -1,7 +1,7 @@
-# CTO.DRS
+# CTO-DRS
 
-> CTO.DRS is a developer who builds Android and desktop apps: keyboards, business and invoicing tools, network and security tools, and developer tools. Every app has a page with screenshots, how to use it, and a direct download from GitHub Releases. The site is in Arabic and English.
-> CTO.DRS مطوّر يبني تطبيقات أندرويد وسطح المكتب: لوحات مفاتيح، أدوات أعمال وفواتير، أدوات شبكات وأمان، وأدوات للمطورين. لكل تطبيق صفحة فيها لقطات وطريقة الاستخدام وتحميل مباشر من GitHub.
+> CTO-DRS is a developer who builds Android and desktop apps: keyboards, business and invoicing tools, network and security tools, and developer tools. Every app has a page with screenshots, how to use it, and a direct download from GitHub Releases. The site is in Arabic and English.
+> CTO-DRS مطوّر يبني تطبيقات أندرويد وسطح المكتب: لوحات مفاتيح، أدوات أعمال وفواتير، أدوات شبكات وأمان، وأدوات للمطورين. لكل تطبيق صفحة فيها لقطات وطريقة الاستخدام وتحميل مباشر من GitHub.
 
 - Site: https://cto-drs.com/
 - Developer page: https://cto-drs.com/about/en/ (Arabic: https://cto-drs.com/about/)

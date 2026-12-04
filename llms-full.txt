@@ -1,4 +1,4 @@
-# CTO.DRS: full app details
+# CTO-DRS: full app details
 
 Site: https://cto-drs.com/ . Developer: https://cto-drs.com/about/en/ . All downloads come from GitHub Releases.
 
