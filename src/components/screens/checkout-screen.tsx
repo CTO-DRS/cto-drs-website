@@ -124,7 +124,8 @@ export function CheckoutScreen() {
           customerName: name.trim(),
           email: email.trim(),
           items,
-          total: Math.round(total),
+          total: Math.round(total), // للعرض فقط — الخادم يعيد الحساب
+          coupon: discountRate > 0 ? "CTO10" : undefined,
         }).catch(() => null);
       }
       const ref = order?.id ?? shortRef("ORD");
