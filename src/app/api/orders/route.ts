@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { db } from "@/lib/db";
 import { requireAdmin } from "@/lib/session";
 import { rateLimit, tooManyRequests, RATE_LIMITS } from "@/lib/rate-limit";
+import { priceOrder, type CatalogItem } from "@/lib/pricing";
 
 export const dynamic = "force-dynamic";
 
@@ -65,7 +66,6 @@ export async function POST(req: NextRequest) {
     const customerName = typeof body.customerName === "string" ? body.customerName.trim() : "";
     const email = typeof body.email === "string" ? body.email.trim().toLowerCase() : "";
     const items = Array.isArray(body.items) ? body.items : [];
-    const total = body.total;
 
     if (customerName.length < 2) {
       return NextResponse.json({ error: "الرجاء إدخال الاسم الكامل" }, { status: 400 });
@@ -76,23 +76,30 @@ export async function POST(req: NextRequest) {
     if (items.length === 0) {
       return NextResponse.json({ error: "سلة الطلب فارغة، أضف منتجات أولاً" }, { status: 400 });
     }
-    if (typeof total !== "number" || !Number.isFinite(total) || total < 0) {
-      return NextResponse.json({ error: "قيمة الإجمالي غير صحيحة" }, { status: 400 });
-    }
 
-    const cleanItems: IncomingItem[] = items.map((it: Record<string, unknown>) => ({
-      id: typeof it.id === "string" ? it.id : undefined,
-      name: String(it.name ?? "").slice(0, 200),
-      price: Number(it.price) || 0,
-      qty: Math.max(1, Number(it.qty) || 1),
-    }));
+    // الأسعار والإجمالي تُحسب هنا من قاعدة البيانات؛ أي سعر أو total من المتصفح يُتجاهل
+    const ids: string[] = [];
+    for (const it of items as Array<Record<string, unknown>>) {
+      if (typeof it?.id === "string" && !ids.includes(it.id)) ids.push(it.id);
+    }
+    const products = await db.product.findMany({
+      where: { id: { in: ids } },
+      select: { id: true, name: true, price: true },
+    });
+    const catalog = new Map<string, CatalogItem>(products.map((p) => [p.id, p]));
+    const priced = priceOrder(items, catalog, body.coupon);
+    if (!priced.ok) {
+      return NextResponse.json({ error: priced.error }, { status: 400 });
+    }
+    const cleanItems: IncomingItem[] = priced.items;
+    const total = priced.total;
 
     const created = await db.order.create({
       data: {
         customerName,
         email,
         items: JSON.stringify(cleanItems),
-        total: Math.round(total),
+        total,
         status: "pending",
       },
     });
