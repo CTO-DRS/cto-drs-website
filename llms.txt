@@ -11,6 +11,7 @@
 
 ## Apps (English pages)
 
+- [DRS AI](https://cto-drs.com/drs-ai/en/): An enterprise AI operating system that runs on your own servers: multi-model chat, agent teams, workflows and a GitHub workspace. Self-hosted, works 100% offline, Arabic-first UI. (Browser)
 - [Saqr Code](https://cto-drs.com/saqr/en/): An Arabic-first AI coding agent for Android: describe what you want in Arabic, and it reads your project, edits files and runs commands. (Android)
 - [NeoKey](https://cto-drs.com/neokey/en/): A smart Arabic keyboard with prediction that understands hamza and taa marbuta, swipe-on-space language switching, and everything processed on your device. (Android)
 - [Daftar](https://cto-drs.com/daftar/en/): Arabic invoices and inventory with paper-invoice scanning and professional PDF export. (Android + Desktop)
@@ -26,6 +27,7 @@
 
 ## التطبيقات (الصفحات العربية)
 
+- [DRS AI](https://cto-drs.com/drs-ai/): نظام تشغيل ذكاء اصطناعي للمؤسسات يعمل على خوادمك الخاصة: محادثة متعددة النماذج وفرق وكلاء وسير عمل ومساحة عمل GitHub. استضافة ذاتية، يعمل دون إنترنت بالكامل، وبواجهة عربية أولاً. (المتصفح)
 - [صقر كود](https://cto-drs.com/saqr/): وكيل البرمجة العربي على أندرويد: اكتب طلبك بالعربية، والصقر يقرأ مشروعك ويعدّل ملفاته وينفّذ الأوامر. (أندرويد)
 - [نيو كيورد](https://cto-drs.com/neokey/): لوحة مفاتيح عربية ذكية بتنبؤ يفهم الهمزات والتاء المربوطة، وتبديل بسحبة على المسافة، وكل المعالجة على جهازك. (أندرويد)
 - [دفتر](https://cto-drs.com/daftar/): فواتير وجرد بالعربية مع مسح ضوئي للفواتير الورقية وتصدير PDF احترافي. (أندرويد + سطح مكتب)
@@ -44,3 +46,4 @@
 - [Full details for each app](https://cto-drs.com/llms-full.txt)
 - [Sitemap](https://cto-drs.com/sitemap.xml)
 - Downloads always point to the latest GitHub release of each app's repository. Apps marked stable or prerelease on the site follow the GitHub release label.
+

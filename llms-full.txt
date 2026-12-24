@@ -2,6 +2,32 @@
 
 Site: https://cto-drs.com/ . Developer: https://cto-drs.com/about/en/ . All downloads come from GitHub Releases.
 
+## DRS AI / DRS AI
+
+- Page (en): https://cto-drs.com/drs-ai/en/
+- Page (ar): https://cto-drs.com/drs-ai/
+- Platform: Browser
+- Status: available
+- Repository: https://github.com/CTO-DRS/DRS-AI
+- Live demo: https://ai.cto-drs.com
+
+An enterprise AI operating system that runs on your own servers: multi-model chat, agent teams, workflows and a GitHub workspace. Self-hosted, works 100% offline, Arabic-first UI.
+نظام تشغيل ذكاء اصطناعي للمؤسسات يعمل على خوادمك الخاصة: محادثة متعددة النماذج وفرق وكلاء وسير عمل ومساحة عمل GitHub. استضافة ذاتية، يعمل دون إنترنت بالكامل، وبواجهة عربية أولاً.
+
+Features:
+- Multi-model AI chat (Ollama, OpenAI, Anthropic, DeepSeek)
+- Sign in with GitHub, Google or email with 2FA
+- GitHub workspace: edit files and open pull requests
+- Arabic RTL, English, French and German UI
+- Self-hosted, works 100% offline
+- 40+ microservices, Kubernetes-ready
+
+How to use:
+1. Open the live demo link - no install needed.
+2. Sign in with GitHub, Google or email. The demo signs you in with a sample account.
+3. Chat with the assistant, switch the UI language from the sidebar, and open the GitHub Workspace to browse repos, edit files and open pull requests.
+4. For the full self-hosted platform, deploy from the repo with Docker Compose or Kubernetes.
+
 ## Saqr Code / صقر كود
 
 - Page (en): https://cto-drs.com/saqr/en/
@@ -275,4 +301,5 @@ A modern Arabic chat app: automatic business replies and a smart summary of what
 Features:
 - Automatic business replies
 - Smart summary of missed messages
+
 
